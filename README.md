@@ -196,6 +196,10 @@ npm run dev -w mcp-doctor-playground
 
 That listens on port 47471.
 
+## Tech stack
+
+TypeScript monorepo on Node.js 20+ (CLI, MCP server, Cloudflare Workers playground). Tests: Vitest; ESLint and Prettier.
+
 ## Development
 
 ```bash
